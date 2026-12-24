@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { COURSES } from '../data/courses';
 
@@ -11,6 +11,12 @@ export default function HomePage() {
   const [searchQuery, setSearchQuery] = useState('');
   const [showAll, setShowAll] = useState(false);
   const [bannerIndex, setBannerIndex] = useState(0);
+  const coursesGridRef = useRef(null);
+
+  const handleCourseSearch = (e) => {
+    e.preventDefault();
+    coursesGridRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
 
   const promoBanners = [
     {
@@ -232,12 +238,12 @@ export default function HomePage() {
             <p>Click on any course to open the Inquiry Page with that course pre-selected.</p>
           </div>
 
-          <div className="course-search-wrap">
+          <form className="course-search-wrap" onSubmit={handleCourseSearch}>
             <i className="fas fa-search"></i>
             <input
               type="text"
               className="course-search-input"
-              placeholder="Search course by name or code (e.g. NEBOSH, FSS001, Electrical)..."
+              placeholder="Search course by name or code (e.g. NEBOSH, FSS001)..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
             />
@@ -251,7 +257,10 @@ export default function HomePage() {
                 <i className="fas fa-times"></i>
               </button>
             )}
-          </div>
+            <button type="submit" className="course-search-btn">
+              Search
+            </button>
+          </form>
 
           <div className="course-filters">
             {[
@@ -274,7 +283,7 @@ export default function HomePage() {
             ))}
           </div>
 
-          <div className="courses-grid">
+          <div className="courses-grid" ref={coursesGridRef}>
             {visibleCourses.map((course) => (
               <div className="course-card" key={course.name}>
                 <div className={`course-icon ${course.color}`}>
