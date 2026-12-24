@@ -404,6 +404,9 @@ export default function HomePage() {
                     <span>Video Coming Soon</span>
                   </div>
                 )}
+                <div className="story-info">
+                  <h3>{story.title}</h3>
+                </div>
               </div>
             ))}
           </div>
