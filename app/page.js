@@ -394,9 +394,16 @@ export default function HomePage() {
                   <video
                     src={story.src}
                     controls
+                    controlsList="nodownload nofullscreen"
+                    disablePictureInPicture
                     playsInline
                     preload="metadata"
                     className="story-video"
+                    onPlay={(e) => {
+                      document.querySelectorAll('.story-video').forEach((v) => {
+                        if (v !== e.currentTarget) v.pause();
+                      });
+                    }}
                   />
                 ) : (
                   <div className="story-video-placeholder">
