@@ -57,13 +57,13 @@ export default function HomePage() {
         <div className="announcement-track">
           <span>
             🔥 <strong>Admission Open for 2026</strong> &bull; 100% Placement Support &nbsp;|&nbsp;
-            🎓 <strong>Our Courses:</strong> NEBOSH, IOSH, OSHA, OTHM, Diploma, Adv. Diploma, PG. Diploma, B.Sc, MBA, ANM, GNM &amp; Lead Auditor &nbsp;|&nbsp;
+            🎓 <strong>Our Courses:</strong> Fire &amp; Safety, NEBOSH, IOSH, OSHA, OTHM, Diploma, Adv. Diploma, PG. Diploma, B.Sc, MBA, ANM, GNM &amp; Lead Auditor &nbsp;|&nbsp;
             📍 <strong>Our Centers:</strong> Ballia (Head Office) &amp; Chapra &nbsp;|&nbsp;
             📞 <strong>Helpline:</strong> +91 6203423697 / +91 9288624653
           </span>
           <span aria-hidden="true">
             🔥 <strong>Admission Open for 2026</strong> &bull; 100% Placement Support &nbsp;|&nbsp;
-            🎓 <strong>Our Courses:</strong> NEBOSH, IOSH, OSHA, OTHM, Diploma, Adv. Diploma, PG. Diploma, B.Sc, MBA, ANM, GNM &amp; Lead Auditor &nbsp;|&nbsp;
+            🎓 <strong>Our Courses:</strong> Fire &amp; Safety, NEBOSH, IOSH, OSHA, OTHM, Diploma, Adv. Diploma, PG. Diploma, B.Sc, MBA, ANM, GNM &amp; Lead Auditor &nbsp;|&nbsp;
             📍 <strong>Our Centers:</strong> Ballia (Head Office) &amp; Chapra &nbsp;|&nbsp;
             📞 <strong>Helpline:</strong> +91 6203423697 / +91 9288624653
           </span>
