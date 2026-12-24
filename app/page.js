@@ -136,7 +136,7 @@ export default function HomePage() {
                 <p>Placement Support</p>
               </div>
               <div className="stat-item">
-                <h3>12+</h3>
+                <h3>30+</h3>
                 <p>Recognized Courses</p>
               </div>
               <div className="stat-item">
