@@ -987,6 +987,67 @@ a {
   font-weight: 600;
 }
 
+/* Success Stories / Placed Students */
+.stories-section {
+  padding: 80px 0;
+  background: var(--bg);
+}
+
+.stories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.story-card {
+  background: #fff;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease;
+}
+
+.story-card:hover {
+  transform: translateY(-5px);
+}
+
+.story-video-placeholder {
+  aspect-ratio: 9 / 14;
+  background: linear-gradient(145deg, var(--secondary), #1e293b);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.story-video-placeholder i {
+  font-size: 3rem;
+  color: var(--accent);
+}
+
+.story-video-placeholder span {
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  font-weight: 600;
+}
+
+.story-info {
+  padding: 16px 18px;
+}
+
+.story-info h3 {
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+
+.story-info p {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
 /* Branches */
 .branches-grid {
   display: grid;

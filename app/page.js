@@ -368,6 +368,42 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Success Stories / Placed Students Section */}
+      <section className="stories-section" id="success-stories">
+        <div className="container">
+          <div className="section-header">
+            <span className="section-tag">Success Stories</span>
+            <h2>
+              Our <span className="gradient-text">Placed Students</span>
+            </h2>
+            <p>
+              Watch our students share their journey from Besafe Academy training to 100%
+              placement.
+            </p>
+          </div>
+
+          <div className="stories-grid">
+            {[
+              { id: 1, title: 'Success Story 1', role: 'Safety Officer Placement' },
+              { id: 2, title: 'Success Story 2', role: 'Fire & Safety Placement' },
+              { id: 3, title: 'Success Story 3', role: 'Industrial HSE Placement' },
+              { id: 4, title: 'Success Story 4', role: 'International Placement' },
+            ].map((story) => (
+              <div className="story-card" key={story.id}>
+                <div className="story-video-placeholder">
+                  <i className="fas fa-play-circle"></i>
+                  <span>Video Coming Soon</span>
+                </div>
+                <div className="story-info">
+                  <h3>{story.title}</h3>
+                  <p>{story.role}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Branches Section */}
       <section className="branches-section" id="branches">
         <div className="container">
