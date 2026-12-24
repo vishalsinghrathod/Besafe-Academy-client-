@@ -1528,4 +1528,15 @@ a {
   .promo-banner-card {
     border-radius: 14px;
   }
+
+  .story-card {
+    max-width: 320px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .story-video {
+    height: 360px;
+    aspect-ratio: auto;
+  }
 }
