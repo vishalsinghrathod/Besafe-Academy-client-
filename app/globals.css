@@ -1371,6 +1371,10 @@ a {
   .form-row {
     grid-template-columns: 1fr;
   }
+
+  .inquiry-form-card {
+    order: -1;
+  }
 }
 
 @media (max-width: 600px) {
@@ -1396,8 +1400,21 @@ a {
     grid-template-columns: 1fr;
   }
 
+  .inquiry-main {
+    padding: 24px 0 50px;
+  }
+
   .inquiry-form-card {
     padding: 22px 16px;
+  }
+
+  .nav-inner .btn {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+
+  .brand-name {
+    font-size: 1.05rem;
   }
 
   .promo-banner-section {
