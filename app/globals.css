@@ -633,6 +633,29 @@ a {
   display: block;
 }
 
+.promo-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.promo-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  background: #cbd5e1;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.promo-dot.active {
+  width: 26px;
+  border-radius: 50px;
+  background: var(--primary);
+}
+
 /* Sections */
 .courses-section,
 .about-section,

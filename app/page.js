@@ -10,11 +10,30 @@ export default function HomePage() {
   const [filter, setFilter] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [showAll, setShowAll] = useState(false);
+  const [bannerIndex, setBannerIndex] = useState(0);
+
+  const promoBanners = [
+    {
+      src: '/images/promo-banner.jpg',
+      alt: 'Besafe Academy Pvt. Ltd. - Learn, Practice, Get Placed',
+    },
+    {
+      src: '/images/promo-banner-2.jpg',
+      alt: 'Besafe Academy Pvt. Ltd. - India Trusted Institute for Fire & Safety Training',
+    },
+  ];
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
     window.addEventListener('scroll', onScroll);
     return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setBannerIndex((prev) => (prev + 1) % 2);
+    }, 4000);
+    return () => clearInterval(timer);
   }, []);
 
   const filteredCourses = COURSES.filter((c) => {
@@ -165,11 +184,22 @@ export default function HomePage() {
         <div className="container">
           <Link href="/inquiry" className="promo-banner-card" aria-label="Enroll Now at Besafe Academy">
             <img
-              src="/images/promo-banner.jpg"
-              alt="Besafe Academy Pvt. Ltd. - Learn, Practice, Get Placed"
+              src={promoBanners[bannerIndex].src}
+              alt={promoBanners[bannerIndex].alt}
               className="promo-banner-img"
             />
           </Link>
+          <div className="promo-dots">
+            {promoBanners.map((_, idx) => (
+              <button
+                key={idx}
+                type="button"
+                className={`promo-dot ${bannerIndex === idx ? 'active' : ''}`}
+                onClick={() => setBannerIndex(idx)}
+                aria-label={`Show banner ${idx + 1}`}
+              />
+            ))}
+          </div>
         </div>
       </section>
 
