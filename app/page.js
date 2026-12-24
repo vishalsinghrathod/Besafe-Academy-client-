@@ -419,7 +419,10 @@ export default function HomePage() {
                     className="story-video"
                     onPlay={(e) => {
                       document.querySelectorAll('.story-video').forEach((v) => {
-                        if (v !== e.currentTarget) v.pause();
+                        if (v !== e.currentTarget) {
+                          v.pause();
+                          v.currentTime = 0;
+                        }
                       });
                     }}
                   />
