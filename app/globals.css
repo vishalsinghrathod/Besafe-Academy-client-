@@ -57,6 +57,40 @@ a {
   -webkit-text-fill-color: transparent;
 }
 
+/* Scrolling Announcement Bar */
+.announcement-bar {
+  background: linear-gradient(90deg, var(--secondary), #1e293b, var(--secondary));
+  color: #fff;
+  font-size: 0.85rem;
+  padding: 8px 0;
+  overflow: hidden;
+  white-space: nowrap;
+  border-bottom: 2px solid var(--primary);
+}
+
+.announcement-track {
+  display: inline-flex;
+  gap: 60px;
+  animation: marqueeScroll 28s linear infinite;
+}
+
+.announcement-bar:hover .announcement-track {
+  animation-play-state: paused;
+}
+
+.announcement-track strong {
+  color: var(--accent);
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
 /* Top Bar */
 .top-bar {
   background: var(--secondary);
