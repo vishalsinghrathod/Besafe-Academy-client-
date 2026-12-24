@@ -384,16 +384,26 @@ export default function HomePage() {
 
           <div className="stories-grid">
             {[
-              { id: 1, title: 'Success Story 1', role: 'Safety Officer Placement' },
-              { id: 2, title: 'Success Story 2', role: 'Fire & Safety Placement' },
-              { id: 3, title: 'Success Story 3', role: 'Industrial HSE Placement' },
-              { id: 4, title: 'Success Story 4', role: 'International Placement' },
+              { id: 1, src: '/videos/story-1.mp4', title: 'Success Story 1', role: 'Safety Officer Placement' },
+              { id: 2, src: '/videos/story-2.mp4', title: 'Success Story 2', role: 'Fire & Safety Placement' },
+              { id: 3, src: '/videos/story-3.mp4', title: 'Success Story 3', role: 'Industrial HSE Placement' },
+              { id: 4, src: '/videos/story-4.mp4', title: 'Success Story 4', role: 'International Placement' },
             ].map((story) => (
               <div className="story-card" key={story.id}>
-                <div className="story-video-placeholder">
-                  <i className="fas fa-play-circle"></i>
-                  <span>Video Coming Soon</span>
-                </div>
+                {story.src ? (
+                  <video
+                    src={story.src}
+                    controls
+                    playsInline
+                    preload="metadata"
+                    className="story-video"
+                  />
+                ) : (
+                  <div className="story-video-placeholder">
+                    <i className="fas fa-play-circle"></i>
+                    <span>Video Coming Soon</span>
+                  </div>
+                )}
                 <div className="story-info">
                   <h3>{story.title}</h3>
                   <p>{story.role}</p>
