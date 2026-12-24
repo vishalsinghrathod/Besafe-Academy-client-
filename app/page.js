@@ -33,36 +33,6 @@ export default function HomePage() {
 
   return (
     <>
-      {/* Top Announcement Bar */}
-      <div className="top-bar">
-        <div className="container top-bar-inner">
-          <div className="top-bar-left">
-            <span className="badge-pulse">
-              <i className="fas fa-fire"></i> Admission Open 2026
-            </span>
-            <span className="top-highlight">
-              भारत सरकार से मान्यता प्राप्त फायर एण्ड सेफ्टी कोर्स &bull; 100% Placement
-            </span>
-          </div>
-          <div className="top-bar-right">
-            <a href="tel:6203423697">
-              <i className="fas fa-phone-alt"></i> +91 6203423697
-            </a>
-            <a href="tel:9288624653">
-              <i className="fas fa-phone-alt"></i> +91 9288624653
-            </a>
-            <a
-              href="https://wa.me/916203423697"
-              target="_blank"
-              rel="noreferrer"
-              className="wa-mini"
-            >
-              <i className="fab fa-whatsapp"></i> WhatsApp
-            </a>
-          </div>
-        </div>
-      </div>
-
       {/* Navbar */}
       <header className={`navbar ${scrolled ? 'scrolled' : ''}`}>
         <div className="container nav-inner">
@@ -475,7 +445,14 @@ export default function HomePage() {
         </div>
       </footer>
 
-      {/* Floating WhatsApp Button */}
+      {/* Floating Call & WhatsApp Buttons */}
+      <a
+        href="tel:6203423697"
+        className="floating-call"
+        aria-label="Call Besafe Academy"
+      >
+        <i className="fas fa-phone-alt"></i>
+      </a>
       <a
         href="https://wa.me/916203423697?text=Hello%20Besafe%20Academy%2C%20I%20want%20to%20enquire%20about%20courses."
         target="_blank"
