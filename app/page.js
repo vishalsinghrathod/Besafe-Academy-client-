@@ -376,10 +376,6 @@ export default function HomePage() {
             <h2>
               Our <span className="gradient-text">Placed Students</span>
             </h2>
-            <p>
-              Watch our students share their journey from Besafe Academy training to 100%
-              placement.
-            </p>
           </div>
 
           <div className="stories-grid">
